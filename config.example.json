@@ -1,0 +1,20 @@
+{
+  "latitude": 52.2297,
+  "longitude": 21.0122,
+
+  "synop_station": "warszawa",
+  "teryt_prefixes": ["14"],
+
+  "lead_minutes": 120,
+  "window_minutes": 20,
+  "rain_threshold_mm": 0.2,
+
+  "use_imgw_warnings": true,
+  "use_imgw_nowcast": true,
+  "use_open_meteo": false,
+
+  "ntfy_server": "https://ntfy.sh",
+  "ntfy_topic": "ZMIEN-NA-WLASNY-tequipy-deszcz-9f2a7c",
+
+  "state_file": "rain_alert_state.json"
+}
